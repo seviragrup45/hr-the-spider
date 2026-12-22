@@ -8,4 +8,9 @@ Bounty: https://make.fun/c/u-crisp-walrus-32-your-houseplant-writes-your-8bce241
 
 main.py writes one line to /output/entry.txt: the houseplant's annual performance review.
 
+Design notes: obvious leaf and watering puns were cut. The line borrows
+the flat scoring language of a workplace appraisal, gives the plant a
+specific grievance with dates and counts, and ends with the statement
+lodged with HR — the spider by the window, the only witness on site.
+
 Licensed under MIT; see the LICENSE file beside this one.
